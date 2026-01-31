@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Raj Vineeth Tambabattula | AI & Pharma Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI",sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+header{
+    background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    color:#fff;
+    text-align:center;
+    padding:35px 20px;
+}
+
+/* PORTFOLIO TITLE */
+.portfolio-title{
+    font-size:14px;
+    letter-spacing:4px;
+    font-weight:600;
+    color:#cfd8dc;
+    margin-bottom:10px;
+}
+
+header h1{margin:0;font-size:32px;}
+header p{margin:6px 0;}
+
+.controls button{
+    padding:8px 16px;
+    margin:8px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:600;
+}
+#editBtn{background:#f4a261;}
+#saveBtn{background:#2a9d8f;color:#fff;display:none;}
+
+section{
+    width:85%;
+    margin:25px auto;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+h2{
+    border-left:6px solid #2c5364;
+    padding-left:12px;
+    margin-bottom:15px;
+}
+.editable{outline:none;}
+
+.project{
+    margin-bottom:15px;
+    padding:12px;
+    border-left:4px solid #2c5364;
+    background:#f9fbfd;
+    border-radius:6px;
+}
+
+ul{padding-left:20px;}
+li{margin-bottom:6px;}
+
+.ask-box{text-align:center;}
+.ask-box input{
+    width:70%;
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:15px;
+}
+.ask-box button{
+    padding:12px 20px;
+    margin-left:8px;
+    background:#2c5364;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+#answer{
+    margin-top:15px;
+    font-weight:500;
+    color:#2c5364;
+    white-space:pre-line;
+}
+
+footer{
+    background:#203a43;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    section{width:92%;}
+    .ask-box input{width:100%;margin-bottom:10px;}
+    .ask-box button{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="portfolio-title">PORTFOLIO</div>
+
+<h1 class="editable" id="name" contenteditable="false">
+RAJ VINEETH TAMBABATTULA
+</h1>
+
+<p class="editable" id="contact" contenteditable="false">
+Kankipadu, Vijayawada, Krishna District, Andhra Pradesh<br>
+📧 rajvineeth7@gmail.com | 📞 8519989617<br>
+DOB: 23/04/2004<br>
+LinkedIn: www.linkedin.com/in/raj-vineeth-tambabattula-b85aaa330
+</p>
+
+<p class="editable" id="objective" contenteditable="false">
+B.Pharm graduate passionate about Data Analytics, Artificial Intelligence, and Machine Learning
+aiming to develop innovative solutions in the pharmaceutical industry.
+</p>
+
+<div class="controls">
+<button id="editBtn">✏️ Edit</button>
+<button id="saveBtn">💾 Save</button>
+</div>
+</header>
+
+<section id="education">
+<h2>Education</h2>
+<p class="editable" contenteditable="false">
+KL University – B.Pharmacy (2022–2026) — 80%<br>
+Sarada College – Intermediate (Bi.P.C) (2020–2021) — 89%<br>
+Nalanda Vidyanikethan – CBSE (2010–2019) — 80%
+</p>
+</section>
+
+<section id="languages">
+<h2>Languages</h2>
+<p class="editable" contenteditable="false">
+English (Fluent), Telugu (Native), Hindi (Proficient)
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul class="editable" contenteditable="false">
+<li>Python</li>
+<li>Artificial Intelligence</li>
+<li>Machine Learning</li>
+<li>Data Analytics & Visualization (Python, Power BI)</li>
+<li>Web App Development</li>
+<li>Prompt Engineering</li>
+<li>Good Communication Skills</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="editable project" contenteditable="false">
+<strong>ALZ_CARE</strong> – AI-powered Alzheimer’s disease prediction system using supervised ML models integrated with an LLM chatbot.
+</div>
+
+<div class="editable project" contenteditable="false">
+<strong>SCI-FI Chatbot</strong> – AI-powered pharma guidance chatbot integrated with LLM (OpenAI).
+</div>
+
+<div class="editable project" contenteditable="false">
+<strong>Project Veritas</strong> – Machine learning system for accurate prediction of desired shelf life of new formulations in pharmaceutical R&D.
+</div>
+
+<div class="editable project" contenteditable="false">
+<strong>Heart Stroke Risk Predictor</strong> – ML model predicting stroke risk based on patient health conditions and symptoms.
+</div>
+
+<div class="editable project" contenteditable="false">
+<strong>LILY</strong> – Personal AI Assistant.
+</div>
+
+<div class="editable project" contenteditable="false">
+<strong>Medibot</strong> – Rule-based medicine prescriber that suggests medications based on symptoms using predefined clinical rules.
+</div>
+
+<div class="editable project" contenteditable="false">
+<strong>Confucius</strong> – Text-to-Speech (TTS) generator for personalized study, converting educational content into natural-sounding audio.
+</div>
+
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<p class="editable" contenteditable="false">
+Python with AI & ML – Data Valley AI (3 Months)<br>
+Medical Coding – Learn to Upgrade (40 hrs)<br>
+Power BI for Beginners – Simplilearn (6 hrs)<br>
+Gen AI for Beginners – Simplilearn & Skill India<br>
+AI Tools Workshop – Be10X (3 hrs)
+</p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<p class="editable" contenteditable="false">
+HETERO Labs (Unit-3) – Formulations R&D Intern<br>
+Hyderabad<br>
+Duration: 45 Days<br>
+03/09/2025 – 17/10/2025<br>
+Status: Fresher
+</p>
+</section>
+
+<section id="achievements">
+<h2>Achievements & Awards</h2>
+<p class="editable" contenteditable="false">
+Awarded Certificate of Merit in Junior Hockey – 80th Greg Memorial Krishna District Sports Meet (2016–17).<br><br>
+Participated in SOF International English Olympiad (IEO) – October 2017 (British Council).<br><br>
+Participated in 8th School Level Painting Competition – Ministry of Water Resources, Govt. of India.<br><br>
+Secured 5th place in St. John’s Golden Folk Dance Competition (2018).<br><br>
+Participated and won quizzes, badminton, cricket, volleyball, hockey, cycle polo, drama skits.
+</p>
+</section>
+
+<section id="hobbies">
+<h2>Hobbies</h2>
+<p class="editable" contenteditable="false">
+Playing mobile games (Cricket, BGMI, Soccer), playing cricket & badminton,
+travelling and exploring new places, spending time with family & friends.
+</p>
+</section>
+
+<section id="interests">
+<h2>Interests & Career Goals</h2>
+<p class="editable" contenteditable="false">
+Data Analytics & Data Visualization in Healthcare sector.<br>
+Integrating Machine Learning & Artificial Intelligence in Pharma industry.<br>
+Personalized Medicine.<br>
+Data-driven Healthcare Solutions.<br>
+Building AI/ML tools for R&D, QC, QA, Hospital Management & Pharmacovigilance.<br>
+Working towards securing my dream job.
+</p>
+</section>
+
+<section class="ask-box">
+<h2>Ask Me About This Resume</h2>
+<input id="question" placeholder="Ask about skills, projects, education, experience..." />
+<button onclick="answerQuestion()">Ask</button>
+<p id="answer"></p>
+</section>
+
+<footer>
+© 2026 Raj Vineeth Tambabattula | AI-Powered Resume Web App
+</footer>
+
+<script>
+const editBtn=document.getElementById("editBtn");
+const saveBtn=document.getElementById("saveBtn");
+const editable=document.querySelectorAll(".editable");
+
+/* Load saved content */
+editable.forEach((el,i)=>{
+  const saved=localStorage.getItem("resume_"+i);
+  if(saved) el.innerHTML=saved;
+});
+
+/* Edit */
+editBtn.onclick=()=>{
+  editable.forEach(el=>el.contentEditable="true");
+  editBtn.style.display="none";
+  saveBtn.style.display="inline-block";
+};
+
+/* Save */
+saveBtn.onclick=()=>{
+  editable.forEach((el,i)=>{
+    el.contentEditable="false";
+    localStorage.setItem("resume_"+i,el.innerHTML);
+  });
+  saveBtn.style.display="none";
+  editBtn.style.display="inline-block";
+};
+
+/* Ask Me */
+function answerQuestion(){
+  const q=document.getElementById("question").value.toLowerCase();
+  const a=document.getElementById("answer");
+
+  if(q.includes("skill")) a.innerText=document.getElementById("skills").innerText;
+  else if(q.includes("project")) a.innerText=document.getElementById("projects").innerText;
+  else if(q.includes("education")) a.innerText=document.getElementById("education").innerText;
+  else if(q.includes("experience")||q.includes("intern")) a.innerText=document.getElementById("experience").innerText;
+  else if(q.includes("award")||q.includes("achievement")) a.innerText=document.getElementById("achievements").innerText;
+  else if(q.includes("interest")||q.includes("goal")) a.innerText=document.getElementById("interests").innerText;
+  else a.innerText="Ask about skills, projects, education, experience, achievements, or interests.";
+}
+</script>
+
+</body>
+</html>
